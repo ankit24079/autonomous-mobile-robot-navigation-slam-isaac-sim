@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.tmp
+*.db
+*.sqlite3
+
+# Local editor state
+.vscode/
+.idea/
+
+# ROS 2 build outputs
+ros_ws/build/
+ros_ws/install/
+ros_ws/log/
+
+# Runtime outputs
+logs/
+results/
+tensorboard/
